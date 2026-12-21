@@ -23,7 +23,7 @@ A continuación, se describen las etapas del proyecto y las herramientas emplead
 
 2. Abrir **comportamiento_clientes.ipynb:** Incluye la preparación y exploración de datos (ejecuta cada celda).
 
-3. Cargar archivo python a **PostgreSQL:** Crea una base de datos SQL y ejecuta las últimas dos celdas para migrar los datos.
+3. Cargar archivo Python a **PostgreSQL:** Crea una base de datos SQL y ejecuta las últimas dos celdas para migrar los datos.
 
 4. Abrir **comportamiento_clientes_consultas.sql:** Une vez migrado los datos, emplea consultas SQL para responder las preguntas de negocio.
 
