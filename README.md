@@ -27,7 +27,7 @@ A continuación, se describen las etapas del proyecto y las herramientas emplead
 
 4. Abrir **comportamiento_clientes_consultas.sql:** Une vez migrado los datos, emplea consultas SQL para responder las preguntas de negocio.
 
-5. Desarrollar **dashboard:** Abre Power Bi, conecta la base de datos y utiliza el diseño más conveniente. Para consultas abre el archivo comportamiento_clientes_dashboard.pbix.
+5. Desarrollar **dashboard:** Abre Power BI, conecta la base de datos y utiliza el diseño más conveniente. Para consultas abre el archivo comportamiento_clientes_dashboard.pbix.
 
 6. Desarrollar **informe y presentación:** Utiliza Word para la creación del informe y PowerPoint para la presentación ejecutiva.
 
