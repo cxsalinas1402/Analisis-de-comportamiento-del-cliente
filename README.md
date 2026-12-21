@@ -35,4 +35,4 @@ A continuación, se describen las etapas del proyecto y las herramientas emplead
 El código se distribuye bajo la [licencia MIT](./LICENSE). 
 
 ## 👨‍💻 Sobre el autor
-Saludos, soy Carlos Salinas, analista de datos y Black Belt en Lean Six Sigma. Transformo datos en información util para tomar mejores decisiones y estructurar soluciones de negocios.
+Saludos, soy Carlos Salinas, analista de datos y Black Belt en Lean Six Sigma. Transformo datos en información útil para tomar mejores decisiones y estructurar soluciones de negocios.
